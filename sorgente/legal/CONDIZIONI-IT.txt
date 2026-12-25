@@ -1,0 +1,46 @@
+UNIVERSAL CLONE (BETA) by wolmuti
+LICENZA D'USO, CONDIZIONI DELLA VERSIONE BETA ED ESCLUSIONE DI RESPONSABILITÀ
+Versione delle condizioni: 1 - dicembre 2026
+
+Avviando o usando Universal Clone (il "Software") accetti queste condizioni. Se non le accetti, spegni il computer e non usare il Software.
+
+1. TITOLARE
+Il Software è sviluppato e distribuito da wolmuti ("wolmuti", "noi"). Contatti: support@wolmuti.com - sito: wolmuti.com.
+
+2. LICENZA GRATUITA
+wolmuti ti concede una licenza gratuita, non esclusiva, non trasferibile e revocabile per usare il Software, anche per la tua attività professionale o d'impresa e per assistere i tuoi clienti. Non puoi vendere, noleggiare o distribuire il Software come prodotto tuo, né rimuovere i riferimenti a wolmuti. Tutti i diritti non concessi espressamente restano di wolmuti. Questo punto non limita i diritti che ti danno le licenze dei componenti di terze parti (punto 9).
+
+3. VERSIONE BETA
+Il Software è una versione BETA, cioè di prova e ancora in sviluppo. Può contenere errori, funzionare in modo diverso dal previsto, non copiare tutti i dati, produrre cloni che non si avviano e causare la perdita o il danneggiamento di dati.
+
+4. LA CLONAZIONE CANCELLA IL DISCO DI DESTINAZIONE
+Copiare un disco o ripristinare un'immagine CANCELLA TUTTO IL CONTENUTO della destinazione, senza possibilità di annullare: verifica con attenzione il disco scelto. Prima di clonare fai una copia dei dati importanti con uno strumento diverso e non cancellare il disco di origine finché non hai controllato che il clone funzioni.
+
+5. DISCHI DANNEGGIATI
+Se scegli di ignorare i settori danneggiati, i dati contenuti in quei settori non vengono copiati e i file che li usano possono risultare rovinati. Leggere un disco guasto può peggiorarne le condizioni: se i dati sono preziosi rivolgiti prima a un laboratorio di recupero dati.
+
+6. NESSUNA GARANZIA
+Il Software è fornito gratuitamente "così com'è" e "come disponibile". Nei limiti massimi consentiti dalla legge, wolmuti non fornisce alcuna garanzia, espressa o implicita, tra cui garanzie di funzionamento senza errori, di completezza della copia, di avvio del clone, di idoneità a uno scopo particolare o di compatibilità con il tuo computer.
+
+7. LIMITAZIONE DI RESPONSABILITÀ
+Nei limiti massimi consentiti dalla legge, wolmuti, i suoi titolari, collaboratori e fornitori non sono responsabili per alcun danno, diretto o indiretto, derivante dall'uso o dall'impossibilità di usare il Software, compresi a titolo di esempio: perdita, alterazione o divulgazione di dati; danni al computer, al sistema operativo o ai dischi; costi di recupero dei dati; interruzione dell'attività, mancato guadagno, sanzioni o danni d'immagine. Restano salvi i casi di dolo o colpa grave e ogni altro caso in cui la responsabilità non può essere esclusa o limitata per legge, compresi i diritti inderogabili riconosciuti ai consumatori.
+
+8. RESPONSABILITÀ DELL'UTENTE, DATI E STATISTICHE
+a) Sei responsabile della scelta dei dischi e delle opzioni, del controllo dell'esito e delle licenze dei sistemi operativi e dei programmi copiati. Se copi dati di altre persone devi essere autorizzato a farlo e rispettare le norme sulla protezione dei dati personali.
+b) I tuoi file e i tuoi dischi restano a te: wolmuti non li riceve e non può leggerli.
+c) A ogni avvio, dopo l'accettazione di queste condizioni e solo se il computer è collegato alla rete via cavo, il Software invia a wolmuti.com un messaggio anonimo usato solo per statistiche interne: nome e versione del programma, sistema operativo, architettura del processore e lingua. L'indirizzo IP non viene registrato e il messaggio non contiene codici identificativi. Puoi disattivarlo togliendo la spunta in questa pagina, prima di premere Continua. La modalità testo non lo invia mai.
+
+9. COMPONENTI DI TERZE PARTI
+Il Software include componenti open source, tra cui Ubuntu, il kernel Linux, partclone, GNU ddrescue, ntfs-3g, QEMU, GRUB, GTK e Python, distribuiti con le rispettive licenze, che restano valide per tali componenti. I marchi citati appartengono ai rispettivi proprietari.
+
+10. MODIFICHE E FINE DELLA BETA
+wolmuti può modificare, sospendere o interrompere il Software o la versione beta in qualsiasi momento e può aggiornare queste condizioni. Il Software è gratuito: wolmuti non è obbligata a fornire assistenza, correzioni o aggiornamenti.
+
+11. MANLEVA
+Ti impegni a tenere indenne wolmuti da pretese di terzi derivanti da un tuo uso del Software contrario a queste condizioni o alla legge, compresa la copia di dati di terzi senza autorizzazione.
+
+12. LEGGE APPLICABILE E FORO
+Queste condizioni sono regolate dalla legge italiana. Per ogni controversia è competente il foro della sede di wolmuti, salvo che tu sia un consumatore: in tal caso è competente il foro del tuo luogo di residenza o domicilio. Se una clausola risulta invalida, le altre restano valide.
+
+13. APPROVAZIONE SPECIFICA
+Ai sensi degli articoli 1341 e 1342 del Codice Civile, l'utente dichiara di approvare specificamente le seguenti clausole: 3 (versione beta), 4 (cancellazione della destinazione), 5 (dischi danneggiati), 6 (nessuna garanzia), 7 (limitazione di responsabilità), 8 (responsabilità dell'utente), 10 (modifiche e fine della beta), 11 (manleva), 12 (legge applicabile e foro).

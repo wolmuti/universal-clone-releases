@@ -1,0 +1,26 @@
+#!/bin/bash
+# Avvia l'interfaccia grafica; se lo schermo non lo permette, la modalità testo.
+L=it; K=it
+grep -q uclone.lingua=en /proc/cmdline && { L=en; K=us; }
+loadkeys $K >/dev/null 2>&1
+export PATH=/usr/sbin:/usr/bin:/sbin:/bin HOME=/root PYTHONDONTWRITEBYTECODE=1
+clear
+[ $L = it ] && echo "Universal Clone: cerco i dischi, attendi..." || echo "Universal Clone: looking for disks, please wait..."
+# I RAID software (Linux, Intel) si vedono come un disco solo, assemblati in sola lettura.
+if [ ! -e /run/uclone-mdadm.conf ]; then
+  echo > /run/uclone-mdadm.conf
+  IMSM_NO_PLATFORM=1 mdadm --assemble --scan --readonly --config=/run/uclone-mdadm.conf >/dev/null 2>&1
+fi
+if ! grep -q uclone.testo /proc/cmdline && [ ! -e /run/uclone-solo-testo ]; then
+  setterm --cursor off
+  INIZIO=$(date +%s)
+  LANG=$([ $L = it ] && echo it_IT.UTF-8 || echo en_GB.UTF-8) xinit /usr/local/bin/uclone-finestra $L $K -- :0 vt1 -keeptty -nolisten tcp > /run/uclone-grafica.log 2>&1
+  # Se la grafica muore subito due volte, si passa alla modalità testo.
+  if [ $(( $(date +%s) - INIZIO )) -le 20 ]; then
+    [ -e /run/uclone-prova ] && touch /run/uclone-solo-testo
+    touch /run/uclone-prova
+  fi
+  exit 0
+fi
+setterm --cursor on; clear
+exec python3 /opt/universal-clone/testo.py --lingua $L

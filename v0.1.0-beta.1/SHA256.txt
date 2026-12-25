@@ -1,0 +1,3 @@
+362dec8c771be3acc5e011cc649a4657b004ad430be6433b50168335af9bdd58  UniversalClone_0.1.0-beta.1_Manual_EN.pdf
+2413227242d20688f72a50876705c3fd1a76cff1fd67226a470cc10ae03f1f99  UniversalClone_0.1.0-beta.1_Manuale_IT.pdf
+a8ee69fbcf195e74fcad884e1fc6a8ba137c50fa65d6fa3e467539cd1d95ca87  UniversalClone_0.1.0-beta.1.iso

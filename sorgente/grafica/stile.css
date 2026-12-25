@@ -1,0 +1,62 @@
+* { font-family: "Inter"; font-size: 14px; -gtk-icon-shadow: none; text-shadow: none; }
+window, .fondo { background-color: @fondo; color: @testo; }
+scrolledwindow, viewport { background-color: transparent; border: none; }
+.testata { background-color: @carta; border-bottom: 1px solid @linea; padding: 9px 18px; }
+.nome { font-family: "Montserrat"; font-weight: 700; font-size: 18px; }
+.beta { background-color: #F2C230; color: #0B1F3A; font-size: 11px; font-weight: 700; padding: 3px 7px; border-radius: 5px; }
+.titolo { font-family: "Montserrat"; font-weight: 700; font-size: 17px; }
+.grande { font-family: "Montserrat"; font-weight: 800; font-size: 26px; }
+.enorme { font-family: "Montserrat"; font-weight: 800; font-size: 72px; }
+.cifra { font-family: "Montserrat"; font-weight: 700; font-size: 17px; }
+.forte { font-weight: 600; }
+.tenue { color: @tenue; }
+.piccolo { font-size: 13px; }
+.pericolo { color: @pericolo; font-weight: 600; }
+.guasto { background-color: @giallo_fondo; color: @giallo_testo; font-size: 12px; font-weight: 600; border-radius: 6px; padding: 4px 9px; }
+.carta { background-color: @carta; border: 1px solid @linea; border-radius: 12px; padding: 16px; }
+.barra { background-color: @carta; border-top: 1px solid @linea; padding: 12px 18px; }
+.lato { background-color: @carta; border-right: 1px solid @linea; padding: 14px 10px; }
+.pannello { background-color: @carta; border-left: 1px solid @linea; padding: 16px 18px; }
+button { background-image: none; background-color: @carta; color: @testo; border: 1px solid @bordo; border-radius: 9px; padding: 8px 16px; font-weight: 600; box-shadow: none; }
+button label { font-weight: 600; }
+button:hover { background-color: @scelto; }
+button:focus, radiobutton:focus, checkbutton:focus { outline: 2px solid @azzurro; outline-offset: 1px; }
+button:disabled { opacity: .45; }
+button.primo { background-color: @blu; color: #fff; border-color: @blu; }
+button.primo:hover { background-color: @blu_scuro; }
+button.primo label { color: #fff; }
+button.via label { font-size: 17px; }
+button.rosso { background-color: #C2341D; border-color: #C2341D; }
+button.rosso label { color: #fff; }
+button.voce { background-color: transparent; border-color: transparent; color: @tenue; padding: 8px 11px; }
+button.voce:hover { background-color: @scelto; }
+button.voce.attiva { background-color: @scelto; color: @collegamento; }
+button.voce label { color: inherit; }
+button.lingua { padding: 6px 9px; border-radius: 0; }
+button.lingua.attiva { background-color: #2B95E5; border-color: #2B95E5; }
+button.lingua.attiva label { color: #0B1F3A; }
+.riga { border: 1px solid @linea; border-radius: 9px; padding: 9px 12px; background-color: @carta; }
+.riga.scelta { border: 2px solid @blu; padding: 8px 11px; background-color: @scelto; }
+.tabella { background-color: @carta; border: 1px solid @linea; border-radius: 10px; }
+.tabella .capo { font-size: 12px; font-weight: 600; color: @tenue; }
+.cella { padding: 6px 8px; }
+.cella.disco { border-top: 1px solid @linea; font-weight: 600; }
+.etichetta_o { background-color: #2B95E5; color: #0B1F3A; font-size: 11px; font-weight: 700; border-radius: 5px; padding: 3px 7px; }
+.etichetta_d { background-color: #F2C230; color: #0B1F3A; font-size: 11px; font-weight: 700; border-radius: 5px; padding: 3px 7px; }
+radio, check { background-image: none; background-color: @carta; border: 1.5px solid @bordo; box-shadow: none; min-width: 16px; min-height: 16px; color: #fff; }
+radio:checked, check:checked { background-color: @blu; border-color: @blu; color: #fff; }
+progressbar trough { background-image: none; background-color: @linea; border: none; border-radius: 8px; min-height: 22px; }
+progressbar progress { background-image: none; background-color: @blu; border: none; border-radius: 8px; min-height: 22px; }
+textview, textview text { background-color: @registro; color: @testo; }
+.registro text { font-family: "DejaVu Sans Mono", monospace; font-size: 12px; }
+entry { background-image: none; background-color: @carta; color: @testo; border: 1px solid @bordo; border-radius: 8px; padding: 8px 10px; box-shadow: none; }
+entry:focus { border-color: @azzurro; }
+.dialogo { background-color: @carta; border: 1px solid @bordo; border-radius: 14px; padding: 24px; }
+.velo { background-color: rgba(5, 14, 27, .55); }
+.riga radio, checkbutton check, radiobutton radio { margin-right: 7px; }
+.cella radio { margin-right: 0; }
+.stretta .testata { padding: 9px 12px; }
+.stretta button.voce { padding: 8px 7px; }
+.stretta .testata button { padding: 7px 9px; }
+.stretta .cifra { font-size: 15px; }
+.stretta .cella { padding: 6px 5px; }

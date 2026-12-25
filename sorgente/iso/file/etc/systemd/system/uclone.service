@@ -1,0 +1,16 @@
+[Unit]
+Description=Universal Clone
+After=systemd-user-sessions.service systemd-udev-settle.service
+Wants=systemd-udev-settle.service
+[Service]
+ExecStart=/usr/local/bin/uclone-sessione
+Restart=always
+RestartSec=1
+StandardInput=tty
+StandardOutput=tty
+StandardError=journal
+TTYPath=/dev/tty1
+TTYReset=yes
+Environment=TERM=linux LANG=C.UTF-8
+[Install]
+WantedBy=multi-user.target
